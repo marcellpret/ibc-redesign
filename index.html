@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>International Baptist Church Berlin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Background Animated Brand Shapes (Massive scales of the logo) -->
+    <div class="bg-shapes">
+        <!-- Massive Logo 1 - Top Left -->
+        <svg class="deco-brand deco-1" viewBox="0 0 88 119" xmlns="http://www.w3.org/2000/svg">
+            <g fill="#d99540">
+                <path
+                    d="M26.7 115.7c-.9-2.3 1-10.8 6.3-28.2 2.8-9.3 5.8-20.1 6.5-23.8 2.7-12.3 4.9-14.5 13.3-12.6 9.2 2 16.1 7 23.7 17.1C81.4 74.7 82.4 79 79 79c-1.1 0-6-2-10.8-4.4s-10.4-4.8-12.4-5.4c-3.8-1-3.8-1-4.8 3.1-3.6 14.3-12.2 33.1-18.6 40.5-3.8 4.4-4.9 5-5.7 2.9" />
+                <path
+                    d="M66.9 85c0 4.4-3.6 8-8 8S51 89.4 51 85s3.5-7.9 7.9-7.9 8 3.5 8 7.9M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M36.5 37.9c-1.6-.5-8.6-1.9-15.5-3S8 32.4 7.3 31.8c-2.2-1.8.5-4.8 6.5-7.6 4.5-2 7.4-2.6 13.6-2.7 7.8-.2 7.8-.2 11.1-7.1 2.1-4.6 4.6-8.2 7.5-10.7 8.3-7.1 8.8-4.7 2.9 14.5-4.2 13.9-6.7 20-8.4 20.4-.5.1-2.3-.2-4-.7M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+                <path d="M36 9.9c0 4.4-3.5 7.9-7.9 7.9s-7.9-3.5-7.9-7.9S23.7 2 28.1 2 36 5.5 36 9.9m-12.2 6.6" />
+            </g>
+            <g fill="#0674b8">
+                <path
+                    d="M17.2 110.5c-2.9-6.2 1-38.2 6.2-51.5.4-1-.7-2.2-3.6-3.8C11 50.4 3 44.5 3 42.9c0-4.2 6.7-5.7 16.7-3.9 13.9 2.6 19.4 5.9 19.2 11.4-.1 4.2-18.1 61.9-19.5 62.3-.6.2-1.6-.8-2.2-2.2" />
+                <path
+                    d="M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M75.4 54.5C62.2 50 50.5 44.9 48.8 42.8c-1.1-1.2-1.8-3.6-1.8-5.9C47 29.5 55.6 10 60.7 6s5.4-.8 1.8 14.7c-1.4 5.8-2.4 10.7-2.3 10.8C77.3 41.8 86.4 50 85.8 54.3c-.4 3-2.2 3.1-10.4.2" />
+                <path d="M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+            </g>
+        </svg>
+
+        <!-- Massive Logo 3 - Middle sections -->
+        <svg class="deco-brand deco-3" viewBox="0 0 88 119" xmlns="http://www.w3.org/2000/svg">
+            <use href=".deco-1" />
+            <g fill="#d99540">
+                <path
+                    d="M26.7 115.7c-.9-2.3 1-10.8 6.3-28.2 2.8-9.3 5.8-20.1 6.5-23.8 2.7-12.3 4.9-14.5 13.3-12.6 9.2 2 16.1 7 23.7 17.1C81.4 74.7 82.4 79 79 79c-1.1 0-6-2-10.8-4.4s-10.4-4.8-12.4-5.4c-3.8-1-3.8-1-4.8 3.1-3.6 14.3-12.2 33.1-18.6 40.5-3.8 4.4-4.9 5-5.7 2.9" />
+                <path
+                    d="M66.9 85c0 4.4-3.6 8-8 8S51 89.4 51 85s3.5-7.9 7.9-7.9 8 3.5 8 7.9M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M36.5 37.9c-1.6-.5-8.6-1.9-15.5-3S8 32.4 7.3 31.8c-2.2-1.8.5-4.8 6.5-7.6 4.5-2 7.4-2.6 13.6-2.7 7.8-.2 7.8-.2 11.1-7.1 2.1-4.6 4.6-8.2 7.5-10.7 8.3-7.1 8.8-4.7 2.9 14.5-4.2 13.9-6.7 20-8.4 20.4-.5.1-2.3-.2-4-.7M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+                <path d="M36 9.9c0 4.4-3.5 7.9-7.9 7.9s-7.9-3.5-7.9-7.9S23.7 2 28.1 2 36 5.5 36 9.9m-12.2 6.6" />
+            </g>
+            <g fill="#0674b8">
+                <path
+                    d="M17.2 110.5c-2.9-6.2 1-38.2 6.2-51.5.4-1-.7-2.2-3.6-3.8C11 50.4 3 44.5 3 42.9c0-4.2 6.7-5.7 16.7-3.9 13.9 2.6 19.4 5.9 19.2 11.4-.1 4.2-18.1 61.9-19.5 62.3-.6.2-1.6-.8-2.2-2.2" />
+                <path
+                    d="M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M75.4 54.5C62.2 50 50.5 44.9 48.8 42.8c-1.1-1.2-1.8-3.6-1.8-5.9C47 29.5 55.6 10 60.7 6s5.4-.8 1.8 14.7c-1.4 5.8-2.4 10.7-2.3 10.8C77.3 41.8 86.4 50 85.8 54.3c-.4 3-2.2 3.1-10.4.2" />
+                <path d="M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+            </g>
+        </svg>
+    </div>
+
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <svg class="logo-icon brand-shapes" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 119"
+                    style="height: 48px; width: auto;">
+                    <g fill="#d99540">
+                        <path
+                            d="M26.7 115.7c-.9-2.3 1-10.8 6.3-28.2 2.8-9.3 5.8-20.1 6.5-23.8 2.7-12.3 4.9-14.5 13.3-12.6 9.2 2 16.1 7 23.7 17.1C81.4 74.7 82.4 79 79 79c-1.1 0-6-2-10.8-4.4s-10.4-4.8-12.4-5.4c-3.8-1-3.8-1-4.8 3.1-3.6 14.3-12.2 33.1-18.6 40.5-3.8 4.4-4.9 5-5.7 2.9" />
+                        <path
+                            d="M66.9 85c0 4.4-3.6 8-8 8S51 89.4 51 85s3.5-7.9 7.9-7.9 8 3.5 8 7.9M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M36.5 37.9c-1.6-.5-8.6-1.9-15.5-3S8 32.4 7.3 31.8c-2.2-1.8.5-4.8 6.5-7.6 4.5-2 7.4-2.6 13.6-2.7 7.8-.2 7.8-.2 11.1-7.1 2.1-4.6 4.6-8.2 7.5-10.7 8.3-7.1 8.8-4.7 2.9 14.5-4.2 13.9-6.7 20-8.4 20.4-.5.1-2.3-.2-4-.7M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+                        <path
+                            d="M36 9.9c0 4.4-3.5 7.9-7.9 7.9s-7.9-3.5-7.9-7.9S23.7 2 28.1 2 36 5.5 36 9.9m-12.2 6.6" />
+                    </g>
+                    <g fill="#0674b8">
+                        <path
+                            d="M17.2 110.5c-2.9-6.2 1-38.2 6.2-51.5.4-1-.7-2.2-3.6-3.8C11 50.4 3 44.5 3 42.9c0-4.2 6.7-5.7 16.7-3.9 13.9 2.6 19.4 5.9 19.2 11.4-.1 4.2-18.1 61.9-19.5 62.3-.6.2-1.6-.8-2.2-2.2" />
+                        <path
+                            d="M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M75.4 54.5C62.2 50 50.5 44.9 48.8 42.8c-1.1-1.2-1.8-3.6-1.8-5.9C47 29.5 55.6 10 60.7 6s5.4-.8 1.8 14.7c-1.4 5.8-2.4 10.7-2.3 10.8C77.3 41.8 86.4 50 85.8 54.3c-.4 3-2.2 3.1-10.4.2" />
+                        <path
+                            d="M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+                    </g>
+                </svg>
+                IBC Berlin
+            </a>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#sermons">Sermons</a></li>
+                    <li><a href="#groups">Groups</a></li>
+                    <li><a href="#visit" class="btn btn-primary" style="padding: 0.6rem 1.25rem;">Plan a Visit</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Welcome to International Baptist Church Berlin</h1>
+            <p>Helping people find and follow Jesus.</p>
+
+            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+                <a href="#visit" class="btn btn-primary">
+                    Plan Your Visit
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#sermons" class="btn btn-secondary">
+                    Watch Online
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <polygon points="10 8 16 12 10 16 10 8" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <div class="hero-image-wrapper scattered-photos">
+            <!-- Photos stacked on top of each other, like falling on a table -->
+            <img src="ibc-landing-1920x1080.jpg" alt="Community" class="photo photo-1">
+            <img src="ibc-landing-1920x1080.jpg" alt="Worship group" class="photo photo-2">
+            <img src="ibc-landing-1920x1080.jpg" alt="Worship band" class="photo photo-3">
+        </div>
+    </section>
+
+    <!-- Who We Are -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-title">
+                <span class="overline">Who We Are</span>
+                <h2>We are a family representing many nations.</h2>
+                <p>We're an evangelical Baptist church and gospel-centered community in Berlin, offering English
+                    services for internationals and locals. We live life together, growing in faith and impacting our
+                    city with the love of Jesus.</p>
+            </div>
+
+            <div class="grid-3">
+                <div class="card text-center">
+                    <div class="feature-icon" style="margin: 0 auto 1.5rem auto;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2v20M5 7h14" />
+                        </svg>
+                    </div>
+                    <h3>Christ-Centered</h3>
+                    <p>Everything we do flows from the Gospel and points back to Jesus and His teachings.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="feature-icon"
+                        style="margin: 0 auto 1.5rem auto; color: var(--color-primary-gold); background: rgba(213, 150, 43, 0.08);">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <circle cx="12" cy="12" r="10" />
+                            <line x1="2" y1="12" x2="22" y2="12" />
+                            <path
+                                d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                        </svg>
+                    </div>
+                    <h3>Multi-ethnic</h3>
+                    <p>We celebrate a diverse family representing many nations, cultures, and backgrounds.</p>
+                </div>
+                <div class="card text-center">
+                    <div class="feature-icon" style="margin: 0 auto 1.5rem auto;">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </div>
+                    <h3>English-speaking</h3>
+                    <p>Connecting expats, students, and locals through a shared language of worship.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Disciple Life Steps -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Disciple Life Steps</h2>
+                <p>Join us on a journey of spiritual growth through these four essential steps of discipleship.</p>
+            </div>
+
+            <div class="grid-4">
+                <div class="card step-card step-1">
+                    <div class="step-icon-wrapper">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h4>Connect</h4>
+                    <p>Build meaningful relationships with God and others in our church community.</p>
+                    <div class="step-number">1</div>
+                </div>
+                <div class="card step-card step-2">
+                    <div class="step-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-sprout w-12 h-12 text-white" aria-hidden="true">
+                            <path
+                                d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3">
+                            </path>
+                            <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4"></path>
+                            <path d="M5 21h14"></path>
+                        </svg>
+                    </div>
+                    <h4>Grow</h4>
+                    <p>Deepen your faith through Bible study, prayer, and spiritual disciplines.</p>
+                    <div class="step-number">2</div>
+                </div>
+                <div class="card step-card step-3">
+                    <div class="step-icon-wrapper">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-hand-heart w-12 h-12 text-white" aria-hidden="true">
+                            <path d="M11 14h2a2 2 0 0 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"></path>
+                            <path
+                                d="m14.45 13.39 5.05-4.694C20.196 8 21 6.85 21 5.75a2.75 2.75 0 0 0-4.797-1.837.276.276 0 0 1-.406 0A2.75 2.75 0 0 0 11 5.75c0 1.2.802 2.248 1.5 2.946L16 11.95">
+                            </path>
+                            <path d="m2 15 6 6"></path>
+                            <path
+                                d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a1 1 0 0 0-2.75-2.91">
+                            </path>
+                        </svg>
+                    </div>
+                    <h4>Serve</h4>
+                    <p>Use your gifts to serve others and make a difference in our community.</p>
+                    <div class="step-number">3</div>
+                </div>
+                <div class="card step-card step-4">
+                    <div class="step-icon-wrapper">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="m22 2-7 20-4-9-9-4Z"></path>
+                            <path d="M22 2 11 13"></path>
+                        </svg>
+                    </div>
+                    <h4>Go</h4>
+                    <p>Share the Gospel and extend God's love beyond our church walls.</p>
+                    <div class="step-number">4</div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 4rem;">
+                <p style="color: var(--color-text-muted); margin-bottom: 1.5rem; font-size: 1.1rem;">Ready to take
+                    your next step?</p>
+                <div style="display: flex; gap: 1rem; justify-content: center;">
+                    <a href="#visit" class="btn btn-primary" style="padding: 0.8rem 2rem;">Plan Your Visit</a>
+                    <a href="#groups" class="btn"
+                        style="padding: 0.8rem 2rem; border: 2px solid var(--color-primary-blue); color: var(--color-primary-blue); background: transparent;">Join
+                        a Life Group</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Live Streams -->
+    <section id="sermons" class="section">
+        <div class="container">
+            <div class="section-title">
+                <span class="overline">Latest Messages</span>
+                <h2>Messages to inspire and guide.</h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="media-card">
+                    <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Sermon Thumbnail">
+                    <div class="media-content">
+                        <span class="pill">New</span>
+                        <h4>What's growing in your life? The Fruit of Faithfulness</h4>
+                        <p style="font-size: 0.875rem; color: var(--color-text-muted);">Mar 16, 2025 · Speaker: Lucas
+                            Ozet</p>
+                    </div>
+                </div>
+                <div class="media-card">
+                    <img src="https://images.unsplash.com/photo-1601142634808-38923eb7c560?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Sermon Thumbnail">
+                    <div class="media-content">
+                        <span class="pill"
+                            style="background: rgba(0, 105, 180, 0.1); color: var(--color-primary-blue);">Message</span>
+                        <h4>What's growing in your life? The Fruit of Kindness</h4>
+                        <p style="font-size: 0.875rem; color: var(--color-text-muted);">Mar 2, 2025 · Speaker: Rev.
+                            Brian Kirby</p>
+                    </div>
+                </div>
+                <div class="media-card">
+                    <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Sermon Thumbnail">
+                    <div class="media-content">
+                        <span class="pill"
+                            style="background: rgba(0, 105, 180, 0.1); color: var(--color-primary-blue);">Message</span>
+                        <h4>What's growing in your life? The Fruit of Love</h4>
+                        <p style="font-size: 0.875rem; color: var(--color-text-muted);">Feb 2, 2025 · Speaker: Rev.
+                            Brian Kirby</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="#" class="btn btn-secondary">
+                    View All on YouTube
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to action (Visit) -->
+    <section id="visit" class="section">
+        <div class="container">
+            <div style="background: var(--color-surface); border-radius: var(--radius-lg); box-shadow: var(--shadow-md); padding: 5rem 2rem; display: flex; flex-direction: column; align-items: center; text-align: center;"
+                class="visit-card">
+                <!-- Massive Logo 2 - Bottom Right of document -->
+                <svg class="deco-brand deco-2" viewBox="0 0 88 119" xmlns="http://www.w3.org/2000/svg">
+                    <use href=".deco-1" />
+                    <g fill="#d99540">
+                        <path
+                            d="M26.7 115.7c-.9-2.3 1-10.8 6.3-28.2 2.8-9.3 5.8-20.1 6.5-23.8 2.7-12.3 4.9-14.5 13.3-12.6 9.2 2 16.1 7 23.7 17.1C81.4 74.7 82.4 79 79 79c-1.1 0-6-2-10.8-4.4s-10.4-4.8-12.4-5.4c-3.8-1-3.8-1-4.8 3.1-3.6 14.3-12.2 33.1-18.6 40.5-3.8 4.4-4.9 5-5.7 2.9" />
+                        <path
+                            d="M66.9 85c0 4.4-3.6 8-8 8S51 89.4 51 85s3.5-7.9 7.9-7.9 8 3.5 8 7.9M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M36.5 37.9c-1.6-.5-8.6-1.9-15.5-3S8 32.4 7.3 31.8c-2.2-1.8.5-4.8 6.5-7.6 4.5-2 7.4-2.6 13.6-2.7 7.8-.2 7.8-.2 11.1-7.1 2.1-4.6 4.6-8.2 7.5-10.7 8.3-7.1 8.8-4.7 2.9 14.5-4.2 13.9-6.7 20-8.4 20.4-.5.1-2.3-.2-4-.7M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+                        <path
+                            d="M36 9.9c0 4.4-3.5 7.9-7.9 7.9s-7.9-3.5-7.9-7.9S23.7 2 28.1 2 36 5.5 36 9.9m-12.2 6.6" />
+                    </g>
+                    <g fill="#0674b8">
+                        <path
+                            d="M17.2 110.5c-2.9-6.2 1-38.2 6.2-51.5.4-1-.7-2.2-3.6-3.8C11 50.4 3 44.5 3 42.9c0-4.2 6.7-5.7 16.7-3.9 13.9 2.6 19.4 5.9 19.2 11.4-.1 4.2-18.1 61.9-19.5 62.3-.6.2-1.6-.8-2.2-2.2" />
+                        <path
+                            d="M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M75.4 54.5C62.2 50 50.5 44.9 48.8 42.8c-1.1-1.2-1.8-3.6-1.8-5.9C47 29.5 55.6 10 60.7 6s5.4-.8 1.8 14.7c-1.4 5.8-2.4 10.7-2.3 10.8C77.3 41.8 86.4 50 85.8 54.3c-.4 3-2.2 3.1-10.4.2" />
+                        <path
+                            d="M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+                    </g>
+                </svg>
+                <div style="max-width: 600px;">
+                    <h2 style="font-size: 2.5rem;">Join us this Sunday</h2>
+                    <p style="margin-bottom: 2rem;">We know that visiting a new church can be intimidating, so we want
+                        to make it as easy as possible. You are welcome exactly as you are.</p>
+
+                    <div
+                        style="display: flex; gap: 1rem; justify-content: center; margin-bottom: 2rem; flex-wrap: wrap;">
+                        <span class="pill" style="background: var(--color-bg); color: var(--color-text-main);">13:00
+                            Service</span>
+                        <span class="pill"
+                            style="background: var(--color-bg); color: var(--color-text-main);">Steglitz</span>
+                        <span class="pill" style="background: var(--color-bg); color: var(--color-text-main);">Kids
+                            Program</span>
+                    </div>
+
+                    <a href="#" class="btn btn-primary">
+                        Get Directions
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="/" class="logo" style="margin-bottom: 1.5rem; display: inline-flex;">
+                        <svg class="logo-icon brand-shapes" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 88 119"
+                            style="height: 48px; width: auto;">
+                            <g fill="#d99540">
+                                <path
+                                    d="M26.7 115.7c-.9-2.3 1-10.8 6.3-28.2 2.8-9.3 5.8-20.1 6.5-23.8 2.7-12.3 4.9-14.5 13.3-12.6 9.2 2 16.1 7 23.7 17.1C81.4 74.7 82.4 79 79 79c-1.1 0-6-2-10.8-4.4s-10.4-4.8-12.4-5.4c-3.8-1-3.8-1-4.8 3.1-3.6 14.3-12.2 33.1-18.6 40.5-3.8 4.4-4.9 5-5.7 2.9" />
+                                <path
+                                    d="M66.9 85c0 4.4-3.6 8-8 8S51 89.4 51 85s3.5-7.9 7.9-7.9 8 3.5 8 7.9M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M36.5 37.9c-1.6-.5-8.6-1.9-15.5-3S8 32.4 7.3 31.8c-2.2-1.8.5-4.8 6.5-7.6 4.5-2 7.4-2.6 13.6-2.7 7.8-.2 7.8-.2 11.1-7.1 2.1-4.6 4.6-8.2 7.5-10.7 8.3-7.1 8.8-4.7 2.9 14.5-4.2 13.9-6.7 20-8.4 20.4-.5.1-2.3-.2-4-.7M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+                                <path
+                                    d="M36 9.9c0 4.4-3.5 7.9-7.9 7.9s-7.9-3.5-7.9-7.9S23.7 2 28.1 2 36 5.5 36 9.9m-12.2 6.6" />
+                            </g>
+                            <g fill="#0674b8">
+                                <path
+                                    d="M17.2 110.5c-2.9-6.2 1-38.2 6.2-51.5.4-1-.7-2.2-3.6-3.8C11 50.4 3 44.5 3 42.9c0-4.2 6.7-5.7 16.7-3.9 13.9 2.6 19.4 5.9 19.2 11.4-.1 4.2-18.1 61.9-19.5 62.3-.6.2-1.6-.8-2.2-2.2" />
+                                <path
+                                    d="M18.1 64.6c0 4.5-3.6 8.2-8.1 8.2s-8.1-3.7-8.1-8.2 3.6-8.1 8.1-8.1 8.1 3.6 8.1 8.1M75.4 54.5C62.2 50 50.5 44.9 48.8 42.8c-1.1-1.2-1.8-3.6-1.8-5.9C47 29.5 55.6 10 60.7 6s5.4-.8 1.8 14.7c-1.4 5.8-2.4 10.7-2.3 10.8C77.3 41.8 86.4 50 85.8 54.3c-.4 3-2.2 3.1-10.4.2" />
+                                <path
+                                    d="M80.7 25.1c0 4.5-3.7 8.2-8.2 8.2s-8.1-3.7-8.1-8.2 3.6-8.2 8.1-8.2 8.2 3.7 8.2 8.2m-12.5 7.2" />
+                            </g>
+                        </svg>
+                        IBC Berlin
+                    </a>
+                    <p style="font-size: 0.95rem;">Helping people find and follow Jesus.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Sermons & Media</a></li>
+                        <li><a href="#">Life Groups</a></li>
+                        <li><a href="#">Plan Your Visit</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Visit Us</h4>
+                    <p>
+                        Rothenburgstraße 12A-13<br>
+                        12165 Berlin, Germany<br>
+                        Sundays at 13:00
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Connect with us</h4>
+                    <ul class="social-links">
+                        <li>
+                            <a href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                                </svg>
+                                Instagram
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M2.5 7.1c.3-1.6 1.4-2.8 3-3.1C8.7 3.5 12 3.5 12 3.5s3.3 0 6.5.5c1.6.3 2.7 1.5 3 3.1.5 3.3.5 4.9.5 4.9s0 1.6-.5 4.9c-.3 1.6-1.4 2.8-3 3.1-3.2.5-6.5.5-6.5.5s-3.3 0-6.5-.5c-1.6-.3-2.7-1.5-3-3.1-.5-3.3-.5-4.9-.5-4.9s0-1.6.5-4.9z" />
+                                    <path d="m10 15 5-3-5-3z" />
+                                </svg>
+                                YouTube
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:admin@ibcberlin.org">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <rect width="20" height="16" x="2" y="4" rx="2" />
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                                </svg>
+                                admin@ibcberlin.org
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div>&copy; 2026 International Baptist Church Berlin</div>
+                <div style="display: flex; gap: 1.5rem;">
+                    <a href="#">Imprint</a>
+                    <a href="#">Data Protection</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Code injected by live-server -->
+    <script>
+        // <![CDATA[  <-- For SVG support
+        if ('WebSocket' in window) {
+            (function () {
+                function refreshCSS() {
+                    var sheets = [].slice.call(document.getElementsByTagName("link"));
+                    var head = document.getElementsByTagName("head")[0];
+                    for (var i = 0; i < sheets.length; ++i) {
+                        var elem = sheets[i];
+                        var parent = elem.parentElement || head;
+                        parent.removeChild(elem);
+                        var rel = elem.rel;
+                        if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+                            var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+                            elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+                        }
+                        parent.appendChild(elem);
+                    }
+                }
+                var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+                var address = protocol + window.location.host + window.location.pathname + '/ws';
+                var socket = new WebSocket(address);
+                socket.onmessage = function (msg) {
+                    if (msg.data == 'reload') window.location.reload();
+                    else if (msg.data == 'refreshcss') refreshCSS();
+                };
+                if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+                    console.log('Live reload enabled.');
+                    sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+                }
+            })();
+        }
+        else {
+            console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+        }
+        // ]]>
+    </script>
+</body>
+
+</html>
